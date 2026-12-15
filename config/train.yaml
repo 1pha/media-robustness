@@ -1,0 +1,23 @@
+hydra:
+  job:
+    chdir: False  # keep hydra = 1.1 change directory behavior
+  run:
+    dir: outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}-${logger.name}
+
+defaults:
+  - _self_
+  - model: resnet
+  - dataset: biobank
+  - scheduler: cosine_anneal_warmup
+  - optim: lion
+  - trainer: default
+  - dataloader: default
+  - metrics: reg
+  - logger: wandb
+  - module: default
+  - callbacks/checkpoint: reg
+  - callbacks/early_stop: reg
+  - callbacks/lr_monitor: default
+  - callbacks/richsummary: default
+  - callbacks/manual_ckpt: anchor
+  - misc: default

@@ -1,0 +1,3 @@
+_target_: pytorch_lightning.loggers.WandbLogger
+project: brain-age
+name: ${model.name} ${misc.seed}

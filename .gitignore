@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.env
+wandb/
+outputs/
+*.nii
+*.nii.gz
+*.ckpt

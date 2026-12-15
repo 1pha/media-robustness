@@ -1,0 +1,7 @@
+mae:
+  _target_: torchmetrics.MeanAbsoluteError
+rmse:
+  _target_: torchmetrics.MeanSquaredError
+  squared: False
+r2:
+  _target_: torchmetrics.R2Score
