@@ -52,6 +52,11 @@ respective providers:
 }
 ```
 
+## License
+
+Released under the MIT License (see `LICENSE`). Some files are derived from third-party projects and keep
+their original licenses; see `THIRD_PARTY_NOTICES.md`.
+
 ## Acknowledgments
 
 This work was supported by the National Research Foundation of Korea and by Institute of Information &
